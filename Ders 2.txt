@@ -25,3 +25,148 @@ git merge branch_name: merge given branch to current branch
   
 
 
+
+
+
+
+
+
+
+//////Console.WriteLine("1ci eded");
+//////    decimal a = decimal.Parse(Console.ReadLine());
+//////Console.WriteLine("2ci eded");
+//////    decimal b = decimal.Parse(Console.ReadLine());
+//////decimal c = a + b;
+//////Console.WriteLine(c);
+
+
+
+//////Console.WriteLine("1ci eded 3 eded");
+//////decimal a =decimal.Parse(Console.ReadLine());
+//////Console.WriteLine("2ci eded");
+//////decimal b = decimal.Parse(Console.ReadLine());
+//////Console.WriteLine("3ci eded");
+//////decimal c = decimal.Parse(Console.ReadLine());
+//////decimal d = a + b + c;
+//////Console.WriteLine(d);
+
+
+
+
+//Console.WriteLine("1ci eded kvadratini");
+//decimal a = decimal.Parse(Console.ReadLine());
+//decimal b = a * a;
+//Console.WriteLine(b);
+
+
+//Console.WriteLine("1ci ededin kubu");
+//decimal a = decimal.Parse(Console.ReadLine());
+//decimal c = a * a * a;
+//Console.WriteLine(c);
+
+
+
+
+//Console.Write("Dairenin sahesini daxil et: ");
+//decimal r = decimal.Parse(Console.ReadLine());
+//decimal r2 = r * r;
+//decimal PI = 3.14m;
+//decimal S = PI * r2;
+//Console.WriteLine(S);
+
+
+//Console.Write("Dairənin uzunlugu daxil et: ");
+//decimal r = decimal.Parse(Console.ReadLine());
+
+//decimal L = 2 * Math.PI * r;
+
+//Console.WriteLine("Dairənin uzunluğu: " + L);
+
+
+//Console.Write("Düzbucaqlının uzunluğunu daxil et (a): ");
+//decimal a = decimal.Parse(Console.ReadLine());
+
+//Console.Write("Düzbucaqlının enini daxil et (b): ");
+//decimal b = decimal.Parse(Console.ReadLine());
+
+//decimal S = a * b;
+
+//Console.WriteLine("Düzbucaqlının sahəsi: " + S);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Console.Write("Saniyəni daxil et: ");
+//int saniye = int.Parse(Console.ReadLine());
+
+//int deqiqe = saniye / 60;
+//int saat = saniye / 3600;
+
+//Console.WriteLine("Dəqiqə: " + deqiqe);
+//Console.WriteLine("Saat: " + saat);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
