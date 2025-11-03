@@ -22,144 +22,214 @@ Stage 3
 
 git merge branch_name: merge given branch to current branch
 
+
+
+
+
+
+//#region task 3 4 
+//Console.Write("Enter a number 1: ");
+//string input1 = Console.ReadLine();
+//int number1 = int.Parse) input);
+
+//Console.Write("Enter a number 2: ");
+//string input2 = Console.ReadLine();
+//int number2 = int.Parse) input);
+
+//if (number1 == number2)
+//    Console.WriteLine(number1 + " = " + number2);
+//else if (number2 > number1)
+//    Console.WriteLine(number1 + " > " + number2);
+//else Console.WriteLine(number1 + " < " + number2);
+
+
+//#endregion
+
+//#regiontask
+//Console.Write("Enter a number 1: ");
+//string input1 = Console.ReadLine();
+//int number1 = int.Parse) input1);
+
+//Console.Write("Enter a number 2: ");
+//string input2 = Console.ReadLine();
+//int number2 = int.Parse) input);
+
+//Console.Write("Enter a number 2: ");
+//string input3 = Console.ReadLine();
+//int number3 = int.Parse) input);
+
+
+//    Console.WriteLine(number1 + " = " + number2);
+//else if (number2 > number1)
+//    Console.WriteLine(number1 + " > " + number2);
+//else Console.WriteLine(number1 + " < " + number2);
+
+
+
+////8ci sual
+//Console.WriteLine("enter number");
+//var number = int.Parse(Console.ReadLine());
+//if (number >= 10 && number <= 20)
+//Console.WriteLine("intervaldir");
+//else
+//Console.WriteLine("deyil");
+
+//var number = int.Parse(Console.ReadLine());
+//if (number > 0)
+//{
+
+//    Console.WriteLine(number * number);
+//}
+//else
+//number *= -1;
+//Console.WriteLine(number);
+
+
+//using System.ComponentModel.Design;
+
+//var temperature = int.Parse(Console.ReadLine());
+//if (temperature < 0)
+//{
+
+//    Console.WriteLine("soyuq");
+//}
+//else if (temperature > 0 && temperature 20 );
+//Console.WriteLine("siring");
+//else Console.WriteLine(
+
+
+
+//var year = int.Parse(Console.ReadLine());
+//if ((year % 4 == 0) && (year % 100 !=0)) || year % 400 =
+
+
+
+//using System.ComponentModel.Design;
+
+//int t1 = int.Parse(Console.ReadLine());
+//int t2 = int.Parse(Console.ReadLine());
+//int t3 = int.Parse(Console.ReadLine());
+
+//if (t1 == t2 && t2 == t3)
+//{
+//    Console("Beraber terefli");
+//    else if (t1 == t2 && t2 != t3)
+//    {
+//        Console.WriteLine("beraber");
+//        IExtenderListService if ()
+//    }
+
+//int t1 = int.Parse(Console.ReadLine());
+//int t2 = int.Parse(Console.ReadLine());
+//int t3 = int.Parse(Console.ReadLine());
+
+//if (t1 == t2 && t2 == t3)
+//Console("Beraber terefli");
+//else if (t1 == t2 && t2 != t3) || (t2 == t3 && t1 != t2))
+//        Console.WriteLine("beraber");
+//else Console.WriteLine("muxtelifterefli");
+
+
+
+
+//var number1 =int.Parse(Console.ReadLine());
+//var number2 = int.Parse(Console.ReadLine());
+//if (number1 % number2 == 0)
+//    Console.WriteLine(number1 / number2);
+//if else (number2 % number1 == 0)
+//    Console.WriteLine(number2 / number1);
+
+
+//var number = int.Parse(Console.ReadLine());
+//if (number < 0) ;
+//number *= -1;
+//    if (number > 10)
+//    Console.WriteLine("boyuk");
+//    else 
+//    Console.WriteLine("kicik");
+
+
+
+//using System.ComponentModel.Design;
+
+//var c = char.Parse(Console.ReadLine());
+//if (c == 'A')
+//    Console.WriteLine("91-100";
+//else if (c == 'B');
+//Console.WriteLine("{81-91)");
+//else if (c == 'C') ;
+//else
+
+//var parol =Console.ReadLine();
+//if (parol.Length >= 8)
+//    Console.WriteLine(dogru);
+
+//else
+//    Console.WriteLine("dogru deyil");
+//         Console.WriteLine("hello");
+
+
+
+//var m1 = double.Parse(Console.ReadLine());
+//var m2 = double.Parse(Console.ReadLine());
+//var m3 = double.Parse(Console.ReadLine());
+//var m = (m1 +m2 +m3)/3;
+//if (m)
+
+
+
+using System.ComponentModel.Design;
+//duzgun
+//Console.WriteLine("Ededi daxil edin");
+//var eded =double.Parse(Console.ReadLine());
+//var eded2 = eded * eded;
+//if (eded2 > 50)
+//{
+//    Console.WriteLine("Boyukdur");
+//}
+//else
+//{
+//    Console.WriteLine("Kicikdir");
+//}
+
+
+
+//Console.WriteLine("gun nomresi");
+//var gun = double.Parse(Console.ReadLine());
+// if (gun == 1)
+//{
+//    Console.WriteLine("1 Ci gun");
+//}
+
+
+//else if (gun == 2)
+//    {
+//        Console.WriteLine("2 Ci gun");
+//    }
+
+// else if (gun == 3)
+//    {
+//        Console.WriteLine("3 Ci gun");
+//    }
+// else if (gun == 4)
+//        {
+//            Console.WriteLine("4 Ci Gun");
+//        }
+//    else if (gun == 5)
+//    {
+//        Console.WriteLine("5 Ci gun ");
+//    }
+//    else if (gun == 6)
+//    {
+//        Console.WriteLine("6 ci gun ");
+//    }
+//    else if (gun == 7)
+//        {
+//            Console.WriteLine(" 7 ci gun");
+//        }
+
+
   
-
-
-
-
-
-
-
-
-
-//////Console.WriteLine("1ci eded");
-//////    decimal a = decimal.Parse(Console.ReadLine());
-//////Console.WriteLine("2ci eded");
-//////    decimal b = decimal.Parse(Console.ReadLine());
-//////decimal c = a + b;
-//////Console.WriteLine(c);
-
-
-
-//////Console.WriteLine("1ci eded 3 eded");
-//////decimal a =decimal.Parse(Console.ReadLine());
-//////Console.WriteLine("2ci eded");
-//////decimal b = decimal.Parse(Console.ReadLine());
-//////Console.WriteLine("3ci eded");
-//////decimal c = decimal.Parse(Console.ReadLine());
-//////decimal d = a + b + c;
-//////Console.WriteLine(d);
-
-
-
-
-//Console.WriteLine("1ci eded kvadratini");
-//decimal a = decimal.Parse(Console.ReadLine());
-//decimal b = a * a;
-//Console.WriteLine(b);
-
-
-//Console.WriteLine("1ci ededin kubu");
-//decimal a = decimal.Parse(Console.ReadLine());
-//decimal c = a * a * a;
-//Console.WriteLine(c);
-
-
-
-
-//Console.Write("Dairenin sahesini daxil et: ");
-//decimal r = decimal.Parse(Console.ReadLine());
-//decimal r2 = r * r;
-//decimal PI = 3.14m;
-//decimal S = PI * r2;
-//Console.WriteLine(S);
-
-
-//Console.Write("Dairənin uzunlugu daxil et: ");
-//decimal r = decimal.Parse(Console.ReadLine());
-
-//decimal L = 2 * Math.PI * r;
-
-//Console.WriteLine("Dairənin uzunluğu: " + L);
-
-
-//Console.Write("Düzbucaqlının uzunluğunu daxil et (a): ");
-//decimal a = decimal.Parse(Console.ReadLine());
-
-//Console.Write("Düzbucaqlının enini daxil et (b): ");
-//decimal b = decimal.Parse(Console.ReadLine());
-
-//decimal S = a * b;
-
-//Console.WriteLine("Düzbucaqlının sahəsi: " + S);
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-//Console.Write("Saniyəni daxil et: ");
-//int saniye = int.Parse(Console.ReadLine());
-
-//int deqiqe = saniye / 60;
-//int saat = saniye / 3600;
-
-//Console.WriteLine("Dəqiqə: " + deqiqe);
-//Console.WriteLine("Saat: " + saat);
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
